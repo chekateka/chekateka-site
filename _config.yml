@@ -1,0 +1,25 @@
+title: Чекатека
+# The team's support address: the footer shows it once it is set here.
+support_email: ""
+# The version of each document: the date chekateka-be records with a consent
+# (`LEGAL_DOCUMENT_VERSIONS` in `src/legal/legal-documents.ts`). A new version
+# is a new date here, the same date there, and the words for it below.
+privacy_version: "2026-12-02"
+privacy_version_date:
+  uk: 2 грудня 2026 року
+terms_version: "2026-12-02"
+terms_version_date:
+  uk: 2 грудня 2026 року
+# Links between pages are relative, so the site works at any address:
+# <owner>.github.io/<repo>/ now, our own domain later.
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+exclude:
+  - README.md
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
